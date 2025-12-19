@@ -1,0 +1,64 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background-color: #002147; /* Dark blue similar to Fox News */
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+main {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+header h1 {
+    font-size: 28px; /* Larger, bold font */
+    margin: 0;
+    color: #FFD700; /* Gold color for headlines, similar to Fox News branding */
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #002147;
+    padding: 10px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 18px; /* Larger links for visibility */
+}
+
+.intro p {
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.content h2,
+.content h3 {
+    color: #002147; /* Headings in dark blue to match the theme */
+}
+
+footer {
+    background-color: #002147;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
